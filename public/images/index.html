@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="/src/style.css" rel="stylesheet">
+  <title>vite-project</title>
+</head>
+
+<body>
+  <!-- main container -->
+  <main>
+        <header class="header-container sticky top-0 z-50 bg-card shadow-md">
+        <div class="header-wrapper">
+          <nav class="flex justify-between items-center p-4 relative">
+
+            <!-- Logo -->
+            <img src="./Frame 9.png" class="h-[60px]" />
+
+            <!-- DESKTOP MENU (DEFAULT VISIBLE) -->
+            <div class="hidden md:flex items-center gap-5">
+
+              <a href="#">About us</a>
+              <a href="#">Services</a>
+              <a href="#">Use Cases</a>
+              <a href="#">Pricing</a>
+              <a href="#">Blog</a>
+              <a class="px-5 py-2 rounded-6 bg-secondary text-background">
+                Request a quote
+              </a>
+            </div>
+
+            <!-- MOBILE MENU -->
+            <details class="md:hidden relative">
+              <summary class="list-none cursor-pointer">
+                <div class="flex flex-col gap-1.5">
+                  <span class="block w-6 h-0.5 bg-black"></span>
+                  <span class="block w-6 h-0.5 bg-black"></span>
+                  <span class="block w-6 h-0.5 bg-black"></span>
+                </div>
+              </summary>
+
+              <div class="absolute right-0 mt-2 w-52 bg-card p-4 flex flex-col gap-4 rounded-md shadow-md z-50">
+                <a href="#">About us</a>
+                <a href="#">Services</a>
+                <a href="#">Use Cases</a>
+                <a href="#">Pricing</a>
+                <a href="#">Blog</a>
+                <a class="px-5 py-2 rounded-6 bg-secondary text-background text-center">
+                  Request a quote
+                </a>
+              </div>
+            </details>
+
+          </nav>
+        </div>
+      </header>
+<!-- hero -->
+      <section class="">
+        <div class=" max-w-1200 mx-auto flex flex-col md:flex-row md:justify-end px-4 md:px-5">
+          <div class="p-4 md:p-5 w-full md:w-auto">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-[60px] md:w-2/3 leading-tight font-bold">Navigating the
+              <br class="hidden md:block"> digital landscape <br class="hidden md:block"> for success
+            </h1>
+            <p class="mt-4 text-base sm:text-lg md:text-xl lg:text-[30px] w-full md:w-[50%]">
+              Our digital marketing agency helps businesses grow and succeed
+              online through a range of services including SEO, PPC, social
+              media marketing, and content creation.
+            </p>
+            <div class="mt-6 md:mt-8">
+              <a href="#" class="inline-block bg-black text-white px-5 py-2 rounded text-sm md:text-base">Book a
+                consultation</a>
+            </div>
+          </div>
+          <div class="hidden md:block w-full mt-5 ">
+            <img src="./Illustration.png" alt="Illustration" class="w-full h-auto max-w-full">
+          </div>
+        </div>
+      </section>
+
+      <!-- brands -->
+      <section >
+        <div class=" max-w-1200 mx-auto px-4">
+          <div
+            class="flex flex-wrap justify-center md:flex-nowrap md:justify-between items-center gap-6 md:gap-0 p-4 md:p-5">
+            <img src="./amazon logo.png" alt="Amazon"
+              class="w-20 sm:w-[100px] md:w-[120px] h-auto transition duration-300 ease-in-out hover:drop-shadow-[0_0_6px_#0D0D0D] hover:grayscale-0">
+            <img src="./dribble logo.png" alt="Dribble"
+              class="w-20 sm:w-[100px] md:w-[120px] h-auto transition duration-300 ease-in-out hover:drop-shadow-[0_0_6px_#0D0D0D] hover:grayscale-0">
+            <img src="./hubspot logo.png" alt="Hubspot"
+              class="w-20 sm:w-[100px] md:w-[120px] h-auto transition duration-300 ease-in-out hover:drop-shadow-[0_0_6px_#0D0D0D] hover:grayscale-0">
+            <img src="./netflix(1).png" alt="Netflix"
+              class="w-20 sm:w-[100px] md:w-[120px] h-auto transition duration-300 ease-in-out hover:drop-shadow-[0_0_6px_#0D0D0D] hover:grayscale-0">
+            <img src="./zoom (1).png" alt="Zoom"
+              class="w-20 sm:w-[100px] md:w-[120px] h-auto transition duration-300 ease-in-out hover:drop-shadow-[0_0_6px_#0D0D0D] hover:grayscale-0">
+          </div>
+      </section>
+      <section>
+        <div
+          class="section-wrapper py-10 md:py-20 flex flex-col md:flex-row items-start md:items-center p-4 md:p-5 gap-4 md:gap-8 px-4">
+          <h2 class="inline-block bg-primary p-2 rounded text-2xl md:text-3xl lg:text-4xl font-bold">Services</h2>
+          <p class="text-sm md:text-base lg:text-lg">At our digital marketing agency, we offer a range of services to
+            <br class="hidden md:block">
+            help businesses grow and succeed online. These services include:
+          </p>
+        </div>
+      </section>
+      <!--cards  -->
+      <section class="">
+        <div class=" mx-auto px-4 md:px-5">
+          <div class="grid gap-6 md:gap-10 grid-cols-1 md:grid-cols-2">
+            <!-- CARD 1 -->
+            <div class="flex flex-col sm:flex-row justify-between rounded-lg bg-gray-100 p-4 md:p-[30px] shadow gap-4">
+              <div class="flex flex-col justify-between">
+                <div>
+                  <p class="flex flex-col rounded-full bg-white px-4 py-1 text-xs md:text-sm font-medium">Search engine
+                  </p>
+                  <p class="mt-2 rounded-full bg-white px-4 py-1 text-xs md:text-sm font-medium">optimization</p>
+                </div>
+                <a href="#" class="mt-4 md:mt-[90px] inline-flex items-center gap-3 no-underline text-black">
+                  <img src="./Icon (2).png" class="h-8 w-8 md:h-[41px] md:w-[41px]" alt="Icon (2).png">
+                  <span class="text-base md:text-[20px]">Learn more</span>
+                </a>
+              </div>
+              <img src="./first.png" class="w-full sm:w-[150px] md:w-[186px] h-auto mx-auto sm:mx-0" alt="">
+            </div>
+            <!-- CARD 2 -->
+            <div class="flex flex-col sm:flex-row justify-between rounded bg-primary p-4 md:p-[30px] shadow gap-4">
+              <div class="flex flex-col justify-between">
+                <div>
+                  <p class="flex flex-col rounded-full bg-white px-4 py-1 text-xs md:text-sm font-medium">Pay-per-click
+                  </p>
+                  <p class="flex flex-col mt-2 rounded-full bg-white px-4 py-1 text-xs md:text-sm font-medium">
+                    advertising</p>
+                </div>
+                <a href="#" class="mt-4 md:mt-20 inline-flex items-center gap-3 no-underline text-black">
+                  <img src="./Icon (2).png" class="h-8 w-8 md:h-[41px] md:w-[41px]" alt="Icon (2).png">
+                  <span class="text-base md:text-[20px]">Learn more</span>
+                </a>
+              </div>
+              <img src="./second.png" class="w-full sm:w-[150px] md:w-[186px] h-auto mx-auto sm:mx-0" alt="second.png">
+            </div>
+            <!-- CARD 3 -->
+            <div class="flex flex-col sm:flex-row justify-between rounded-lg bg-black p-4 md:p-[30px] shadow gap-4">
+              <div class="flex flex-col justify-between">
+                <div>
+                  <p class="flex flex-col rounded-full bg-gray-800 px-4 py-1 text-xs md:text-sm text-white">Social Media
+                  </p>
+                  <p class="flex flex-col mt-2 rounded-full bg-gray-800 px-4 py-1 text-xs md:text-sm text-white">
+                    Marketing</p>
+                </div>
+
+                <a href="#" class="mt-4 md:mt-[90px] inline-flex items-center gap-3 no-underline text-white">
+                  <img src="./Icon (1).png" class="h-8 w-8 md:h-[41px] md:w-[41px]" alt="">
+                  <span class="text-base md:text-[20px]">Learn more</span>
+                </a>
+              </div>
+
+              <img src="./third.png" class="w-full sm:w-[150px] md:w-[186px] h-auto mx-auto sm:mx-0" alt="">
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="flex flex-col sm:flex-row justify-between rounded-lg bg-gray-100 p-4 md:p-[30px] shadow gap-4">
+              <div class="flex flex-col justify-between">
+                <div>
+                  <p class="flex flex-col rounded-full bg-white px-4 py-1 text-xs md:text-sm font-medium">Email</p>
+                  <p class="flex flex-col mt-2 rounded-full bg-white px-4 py-1 text-xs md:text-sm font-medium">Marketing
+                  </p>
+                </div>
+
+                <a href="#" class="mt-4 md:mt-[90px] inline-flex items-center gap-3 no-underline text-black">
+                  <img src="./Icon (2).png" class="h-8 w-8 md:h-[41px] md:w-[41px]" alt="">
+                  <span class="text-base md:text-[20px]">Learn more</span>
+                </a>
+              </div>
+
+              <img src="./four.png" class="w-full sm:w-[150px] md:w-[186px] h-auto mx-auto sm:mx-0" alt="">
+            </div>
+
+            <!-- CARD 5 -->
+            <div class="flex flex-col sm:flex-row justify-between rounded-lg bg-primary p-4 md:p-[30px] shadow gap-4">
+              <div class="flex flex-col justify-between">
+                <div>
+                  <p class="flex flex-col rounded-full bg-white px-4 py-1 text-xs md:text-sm font-medium">Content</p>
+                  <p class="flex flex-col mt-2 rounded-full bg-white px-4 py-1 text-xs md:text-sm font-medium">Creation
+                  </p>
+                </div>
+
+                <a href="#" class="mt-4 md:mt-[90px] inline-flex items-center gap-3 no-underline text-black">
+                  <img src="./Icon (2).png" class="h-8 w-8 md:h-[41px] md:w-[41px]" alt="">
+                  <span class="text-base md:text-[20px]">Learn more</span>
+                </a>
+              </div>
+
+              <img src="./five.png" class="w-full sm:w-[150px] md:w-[186px] h-auto mx-auto sm:mx-0" alt="">
+            </div>
+
+            <!-- CARD 6 -->
+            <div class="flex flex-col sm:flex-row justify-between rounded-lg bg-black p-4 md:p-[30px] shadow gap-4">
+              <div class="flex flex-col justify-between">
+                <div>
+                  <p class="flex flex-col rounded-full bg-gray-800 px-4 py-1 text-xs md:text-sm text-white">Analytics
+                    and</p>
+                  <p class="flex flex-col mt-2 rounded-full bg-gray-800 px-4 py-1 text-xs md:text-sm text-white">
+                    Tracking</p>
+                </div>
+
+                <a href="#" class="mt-4 md:mt-[90px] inline-flex items-center gap-3 no-underline text-white">
+                  <img src="./Icon (1).png" class="h-8 w-8 md:h-[41px] md:w-[41px]" alt="">
+                  <span class="text-base md:text-[20px]">Learn more</span>
+                </a>
+              </div>
+
+              <img src="./six.png" class="w-full sm:w-[150px] md:w-[186px] h-auto mx-auto sm:mx-0" alt="">
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="">
+        <div class=" flex flex-col md:flex-row items-center justify-between gap-6 md:gap-10 rounded-xl bg-gray-100 mx-4 md:m-5 p-4 md:p-5md md:mt-10">
+
+          <!-- Left Content -->
+          <div class="max-w-xl w-full">
+            <h1 class="text-2xl md:text-3xl font-bold text-gray-900">
+              Let's make things happen
+            </h1>
+
+            <p class="mt-4 text-sm md:text-base text-gray-600">
+              Contact us today to learn more about how our digital marketing services can help your business grow
+              and succeed online.
+            </p>
+            <a href="#"
+              class="mt-6 inline-block rounded-lg bg-secondary px-6 py-3 font-medium text-white transition hover:bg-primary text-sm md:text-base">
+              Get your free proposal
+            </a>
+          </div>
+          <!-- Right Image -->
+          <div class="relative">
+            <img src="./Illustration2.png" class="w-full max-w-[320px] mx-auto md:mx-0 md:w-[320px]"
+              alt="Illustration2.png">
+          </div>
+      </section>
+
+      <section>
+        <div
+          class="py-10 md:py-20 flex flex-col md:flex-row items-start md:items-center p-4 md:p-5 gap-4 md:gap-8 px-4">
+          <h2 class="inline-block bg-primary p-2 rounded text-2xl md:text-3xl lg:text-4xl font-bold">Case Studies</h2>
+          <p class="text-sm md:text-base lg:text-lg">Explore Real-Life Examples of Our Proven Digital Marketing <br
+              class="hidden md:block"> Success through Our Case Studies:</p>
+        </div>
+      </section>
+      <section class="py-8 md:py-16">
+        <div class=" max-w-container mx-auto px-4">
+
+          <!-- Black Wrapper -->
+          <div class="bg-black rounded-[20px] md:rounded-[40px] px-6 md:px-12 py-8 md:py-16">
+            <div class="flex flex-col lg:grid lg:grid-cols-3 gap-8 md:gap-16 text-white">
+
+              <!-- Card 1 -->
+              <div class="flex flex-col justify-between gap-6 md:gap-8">
+                <p class="text-base md:text-lg leading-relaxed max-w-full lg:max-w-[320px]">
+                  For a local restaurant, we implemented a targeted PPC campaign
+                  that resulted in a 50% increase in website traffic and a 25%
+                  increase in sales.
+                </p>
+
+                <a href="#"
+                  class="inline-flex items-center gap-3 text-lime-400 hover:text-lime-300 transition text-sm md:text-base">
+                  Learn more
+                  <img src="./Icon (3).png" class="w-5 h-5 md:w-6 md:h-6" />
+                </a>
+              </div>
+
+              <!-- Card 2 -->
+              <div class="flex flex-col justify-between gap-6 md:gap-8">
+                <p class="text-base md:text-lg leading-relaxed max-w-full lg:max-w-[320px]">
+                  For a B2B software company, we developed an SEO strategy that
+                  resulted in first page rankings for key keywords and a 200%
+                  increase in organic traffic.
+                </p>
+
+                <a href="#"
+                  class="inline-flex items-center gap-3 text-lime-400 hover:text-lime-300 transition text-sm md:text-base">
+                  Learn more
+                  <img src="./Icon (3).png" class="w-5 h-5 md:w-6 md:h-6" />
+                </a>
+              </div>
+
+              <!-- Card 3 -->
+              <div class="flex flex-col justify-between gap-6 md:gap-8">
+                <p class="text-base md:text-lg leading-relaxed max-w-full lg:max-w-[320px]">
+                  For a national retail chain, we created a social media marketing
+                  campaign that increased followers by 35% and generated a 60%
+                  increase in online sales.
+                </p>
+
+                <a href="#"
+                  class="inline-flex items-center gap-3 text-lime-400 hover:text-lime-300 transition text-sm md:text-base">
+                  Learn more
+                  <img src="./Icon (3).png" class="w-5 h-5 md:w-6 md:h-6" />
+                </a>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <section >
+        <div
+          class=" py-10 md:py-20 flex flex-col md:flex-row items-start md:items-center p-4 md:p-5 gap-4 md:gap-8 px-4">
+          <h2 class="inline-block bg-primary p-2 rounded text-2xl md:text-3xl lg:text-4xl font-bold">Our working process
+          </h2>
+          <p class="text-sm md:text-base lg:text-lg">Step-by-Step Guide to Achieving <br class="hidden md:block">Your
+            Business Goals</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-wrapper flex flex-col gap-4 md:gap-5 mt-10 md:mt-20 p-4 md:p-5 px-4">
+
+          <!-- Active Card -->
+          <div
+            class="bg-[#B9FF66] rounded-[15px] md:rounded-[20px] px-4 md:px-[60px] py-6 md:py-[41px] shadow-[0_4px_0_#0D0D0D] cursor-pointer">
+
+            <!-- Header -->
+            <div class="flex items-center gap-4 md:gap-[30px] flex-wrap">
+              <p class="text-3xl md:text-[48px] font-bold leading-none">01</p>
+
+              <p class="flex-1 text-base md:text-[20px] font-medium text-[#0D0D0D] min-w-[200px]">
+                Consultation
+              </p>
+
+              <img src="./subtract icon (1).png" alt="" class="w-5 h-5 md:w-auto md:h-auto">
+            </div>
+
+            <hr class="my-4 md:my-6 border-[#0D0D0D]" />
+            <div>
+              <p class="text-sm md:text-base text-[#0D0D0D]">
+                During the initial consultation, we will discuss your business goals and
+                objectives, target audience, and current marketing efforts. This will
+                allow us to understand your needs and tailor our services to best fit
+                your requirements.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="bg-[#d0d0d0] rounded-[15px] md:rounded-[20px] px-4 md:px-[60px] py-6 md:py-[41px] shadow-[0_4px_0_#0D0D0D] cursor-pointer">
+            <div class="flex items-center gap-4 md:gap-[30px] flex-wrap">
+              <p class="text-3xl md:text-[48px] font-bold">02</p>
+              <p class="flex-1 text-base md:text-[20px] font-medium text-[#0D0D0D] min-w-[200px]">
+                Research and Strategy Development
+              </p>
+              <img src="./Plus icon.png" alt="" class="w-5 h-5 md:w-auto md:h-auto">
+            </div>
+          </div>
+
+          <div
+            class="bg-[#d0d0d0] rounded-[15px] md:rounded-[20px] px-4 md:px-[60px] py-6 md:py-[41px] shadow-[0_4px_0_#0D0D0D] cursor-pointer">
+            <div class="flex items-center gap-4 md:gap-[30px] flex-wrap">
+              <p class="text-3xl md:text-[48px] font-bold">03</p>
+              <p class="flex-1 text-base md:text-[20px] font-medium text-[#0D0D0D] min-w-[200px]">
+                Implementation
+              </p>
+              <img src="./Plus icon.png" alt="" class="w-5 h-5 md:w-auto md:h-auto">
+            </div>
+          </div>
+
+          <div
+            class="bg-[#d0d0d0] rounded-[15px] md:rounded-[20px] px-4 md:px-[60px] py-6 md:py-[41px] shadow-[0_4px_0_#0D0D0D] cursor-pointer">
+            <div class="flex items-center gap-4 md:gap-[30px] flex-wrap">
+              <p class="text-3xl md:text-[48px] font-bold">04</p>
+              <p class="flex-1 text-base md:text-[20px] font-medium text-[#0D0D0D] min-w-[200px]">
+                Monitoring and Optimization
+              </p>
+              <img src="./Plus icon.png" alt="" class="w-5 h-5 md:w-auto md:h-auto">
+            </div>
+          </div>
+
+          <div
+            class="bg-[#d0d0d0] rounded-[15px] md:rounded-[20px] px-4 md:px-[60px] py-6 md:py-[41px] shadow-[0_4px_0_#0D0D0D] cursor-pointer">
+            <div class="flex items-center gap-4 md:gap-[30px] flex-wrap">
+              <p class="text-3xl md:text-[48px] font-bold">05</p>
+              <p class="flex-1 text-base md:text-[20px] font-medium text-[#0D0D0D] min-w-[200px]">
+                Reporting and Communication
+              </p>
+              <img src="./Plus icon.png" alt="" class="w-5 h-5 md:w-auto md:h-auto">
+            </div>
+          </div>
+
+          <div
+            class="bg-[#d0d0d0] rounded-[15px] md:rounded-[20px] px-4 md:px-[60px] py-6 md:py-[41px] shadow-[0_4px_0_#0D0D0D] cursor-pointer">
+            <div class="flex items-center gap-4 md:gap-[30px] flex-wrap">
+              <p class="text-3xl md:text-[48px] font-bold">06</p>
+              <p class="flex-1 text-base md:text-[20px] font-medium text-[#0D0D0D] min-w-[200px]">
+                Continual Improvement
+              </p>
+              <img src="./Plus icon.png" alt="" class="w-5 h-5 md:w-auto md:h-auto">
+            </div>
+          </div>
+      </section>
+
+      <section>
+        <div
+          class=" py-10 md:py-20 flex flex-col md:flex-row items-start md:items-center p-4 md:p-5 gap-4 md:gap-8 px-4">
+          <h2 class="inline-block bg-primary p-2 rounded text-2xl md:text-3xl lg:text-4xl font-bold">Teams</h2>
+          <p class="text-sm md:text-base lg:text-lg">Meet the skilled and experienced team behind our <br
+              class="hidden md:block">successful digital marketing strategies</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="flex flex-col lg:grid lg:grid-cols-3 gap-6 md:gap-10 pb-5 mx-4 md:m-5 px-4">
+
+          <!-- Card -->
+          <div class="border-2 rounded-[20px] md:rounded-[30px] p-4 md:p-8 shadow-[0_6px_1px_#000]">
+
+            <!-- Top -->
+            <div class="flex justify-between gap-2 md:gap-3 pb-4 md:pb-5 flex-wrap sm:flex-nowrap">
+              <div>
+                <img src="./john.png" alt="john" class="w-16 h-16 md:w-auto md:h-auto">
+              </div>
+
+              <div class="flex flex-col pt-4 md:pt-10 text-base md:text-[20px]">
+                <h1 class="font-semibold">John Smith</h1>
+                <p class="text-gray-600 text-sm md:text-base">CEO and founder</p>
+              </div>
+
+              <div>
+                <img src="./Social icon (1).png" alt="" class="w-6 h-6 md:w-auto md:h-auto">
+              </div>
+            </div>
+
+            <hr>
+
+            <!-- Description -->
+            <div class="pt-4 md:pt-5">
+              <p class="text-sm md:text-base">
+                10+ years of experience in digital marketing. Expertise in SEO, PPC,and content strategy
+              </p>
+            </div>
+          </div>
+
+          <div class="border-2 rounded-[20px] md:rounded-[30px] p-4 md:p-8 shadow-[0_6px_1px_#000]">
+            <div class="flex justify-between gap-2 md:gap-3 pb-4 md:pb-5 flex-wrap sm:flex-nowrap">
+              <div>
+                <img src="./jane.png" alt="jane" class="w-16 h-16 md:w-auto md:h-auto">
+              </div>
+
+              <div class="flex flex-col pt-4 md:pt-10 text-base md:text-[20px]">
+                <h1 class="font-semibold">Jane Doe</h1>
+                <p class="text-gray-600 text-sm md:text-base">Director of Operations</p>
+              </div>
+
+              <div>
+                <img src="./Social icon (1).png" alt="" class="w-6 h-6 md:w-auto md:h-auto">
+              </div>
+            </div>
+
+            <hr>
+
+            <div class="pt-4 md:pt-5">
+              <p class="text-sm md:text-base">
+                7+ years of experience in project management and team leadership. Strong organizational and
+                communication
+                skills
+              </p>
+            </div>
+          </div>
+
+          <div class="border-2 rounded-[20px] md:rounded-[30px] p-4 md:p-8 shadow-[0_6px_1px_#000]">
+            <div class="flex justify-between gap-2 md:gap-3 pb-4 md:pb-5 flex-wrap sm:flex-nowrap">
+              <div>
+                <img src="./brown.png" alt="jane" class="w-16 h-16 md:w-auto md:h-auto">
+              </div>
+
+              <div class="flex flex-col pt-4 md:pt-10 text-base md:text-[20px]">
+                <h1 class="font-semibold">Michael Brown</h1>
+                <p class="text-gray-600 text-sm md:text-base">Senior SEO Specialist</p>
+              </div>
+
+              <div>
+                <img src="./Social icon (1).png" alt="" class="w-6 h-6 md:w-auto md:h-auto">
+              </div>
+            </div>
+
+            <hr>
+
+            <div class="pt-4 md:pt-5">
+              <p class="text-sm md:text-base">
+                5+ years of experience in SEO and content creation. Proficient in keyword research and on-page
+                optimization
+              </p>
+            </div>
+          </div>
+
+          <div class="border-2 rounded-[20px] md:rounded-[30px] p-4 md:p-8 shadow-[0_6px_1px_#000]">
+            <div class="flex justify-between gap-2 md:gap-3 pb-4 md:pb-5 flex-wrap sm:flex-nowrap">
+              <div>
+                <img src="./emily.png" alt="jane" class="w-16 h-16 md:w-auto md:h-auto">
+              </div>
+
+              <div class="flex flex-col pt-4 md:pt-10 text-base md:text-[20px]">
+                <h1 class="font-semibold">Emily Johnson</h1>
+                <p class="text-gray-600 text-sm md:text-base">PPC Manager</p>
+              </div>
+
+              <div>
+                <img src="./Social icon (1).png" alt="" class="w-6 h-6 md:w-auto md:h-auto">
+              </div>
+            </div>
+
+            <hr>
+
+            <div class="pt-4 md:pt-5">
+              <p class="text-sm md:text-base">
+                3+ years of experience in paid search advertising. Skilled in campaign management and performance
+                analysis
+              </p>
+            </div>
+          </div>
+
+          <div class="border-2 rounded-[20px] md:rounded-[30px] p-4 md:p-8 shadow-[0_6px_1px_#000]">
+            <div class="flex justify-between gap-2 md:gap-3 pb-4 md:pb-5 flex-wrap sm:flex-nowrap">
+              <div>
+                <img src="./brain.png" alt="jane" class="w-16 h-16 md:w-auto md:h-auto">
+              </div>
+
+              <div class="flex flex-col pt-4 md:pt-10 text-base md:text-[20px]">
+                <h1 class="font-semibold">Brian Williams</h1>
+                <p class="text-gray-600 text-sm md:text-base">Social Media Specialist</p>
+              </div>
+
+              <div>
+                <img src="./Social icon (1).png" alt="" class="w-6 h-6 md:w-auto md:h-auto">
+              </div>
+            </div>
+
+            <hr>
+
+            <div class="pt-4 md:pt-5">
+              <p class="text-sm md:text-base">
+                4+ years of experience in social media marketing. Proficient in creating and scheduling content,
+                analyzing
+                metrics, and building engagement</p>
+            </div>
+          </div>
+
+          <div class="border-2 rounded-[20px] md:rounded-[30px] p-4 md:p-8 shadow-[0_6px_1px_#000]">
+            <div class="flex justify-between gap-2 md:gap-3 pb-4 md:pb-5 flex-wrap sm:flex-nowrap">
+              <div>
+                <img src="./brain.png" alt="jane" class="w-16 h-16 md:w-auto md:h-auto">
+              </div>
+
+              <div class="flex flex-col pt-4 md:pt-10 text-base md:text-[20px]">
+                <h1 class="font-semibold">Brian Williams</h1>
+                <p class="text-gray-600 text-sm md:text-base">Social Media Specialist</p>
+              </div>
+
+              <div>
+                <img src="./Social icon (1).png" alt="" class="w-6 h-6 md:w-auto md:h-auto">
+              </div>
+            </div>
+
+            <hr>
+
+            <div class="pt-4 md:pt-5">
+              <p class="text-sm md:text-base">
+                2+ years of experience in writin and editing Skilled in creating compelling, SEO-optimized content for
+                various
+                industries</p>
+            </div>
+          </div>
+
+          <!-- button -->
+          <div class="col-span-1 lg:col-span-3 flex justify-center lg:justify-end mt-6 md:mt-8">
+            <a href="#"
+              class="px-5 py-2 rounded-[6px] bg-secondary text-background hover:bg-primary text-sm md:text-base">
+              See all teams
+            </a>
+          </div>
+
+      </section>
+      <section>
+        <div
+          class="py-10 md:py-20 flex flex-col md:flex-row items-start md:items-center p-4 md:p-5 gap-4 md:gap-8 px-4">
+          <h2 class="inline-block bg-primary p-2 rounded text-2xl md:text-3xl lg:text-4xl font-bold">Testimonials</h2>
+          <p class="text-sm md:text-base lg:text-lg">Hear from Our Satisfied Clients: Read Our Testimonials <br
+              class="hidden md:block"> to Learn More about Our Digital Marketing Services
+          </p>
+        </div>
+      </section>
+
+      <section class="p-4 md:p-5 px-4">
+        <div class="bg-[#0D0D0D] text-white rounded-2xl overflow-hidden pr-4 md:pr-10">
+          <!-- Slider -->
+          <div class="flex flex-col lg:flex-row justify-center items-start gap-6 md:gap-10 pt-6 md:pt-10 px-4">
+
+            <!-- Testimonial Item 1 -->
+            <div class="flex flex-col items-start gap-4 md:gap-6 w-full lg:min-w-[420px]">
+              <div
+                class="relative bg-transparent border border-[#B9FF66] p-6 md:p-8 rounded-[20px] md:rounded-[30px] w-full">
+                <p class="text-sm md:text-base leading-relaxed">
+                  "We have been working with Positivus for the past year
+                  and have seen a significant increase in website traffic
+                  and leads as a result of their efforts."
+                </p>
+                <!-- Triangle -->
+                <div
+                  class="absolute -bottom-3 left-6 md:left-10 w-5 h-5 bg-[#0D0D0D] border-l-[1.5px] border-b-[1.5px] border-[#B9FF66] rotate-[-45deg]">
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-col items-start gap-4 md:gap-6 w-full lg:min-w-[420px]">
+              <div
+                class="relative bg-transparent border border-[#B9FF66] p-6 md:p-8 rounded-[20px] md:rounded-[30px] w-full opacity-100">
+                <p class="text-sm md:text-base leading-relaxed">
+                  "We have been working with Positivus for the past year
+                  and have seen a significant increase in website traffic
+                  and leads as a result of their efforts."
+                </p>
+                <div
+                  class="absolute -bottom-3 left-6 md:left-10 w-5 h-5 bg-[#0D0D0D] border-l-[1.5px] border-b-[1.5px] border-[#B9FF66] rotate-[-45deg]">
+                </div>
+              </div>
+              <div class="mt-4 md:mt-5 ml-6 md:ml-12">
+                <h4 class="text-base md:text-lg font-semibold">John Smith</h4>
+                <p class="text-sm md:text-base text-gray-400">Marketing Director at XYZ Corp</p>
+              </div>
+            </div>
+
+            <!-- Testimonial Item 3 -->
+            <div class="flex flex-col items-start gap-4 md:gap-6 w-full lg:min-w-[420px]">
+              <div
+                class="relative bg-transparent border border-[#B9FF66] p-6 md:p-8 rounded-[20px] md:rounded-[30px] w-full">
+                <p class="text-sm md:text-base leading-relaxed">
+                  "We have been working with Positivus for the past year
+                  and have seen a significant increase in website traffic
+                  and leads as a result of their efforts."
+                </p>
+                <div
+                  class="absolute -bottom-3 left-6 md:left-10 w-5 h-5 bg-[#0D0D0D] border-l-[1.5px] border-b-[1.5px] border-[#B9FF66] rotate-[-45deg]">
+                </div>
+              </div>
+              <div class="mt-4 md:mt-5 ml-6 md:ml-12">
+                <h4 class="font-bold text-white text-base md:text-lg">John Smith</h4>
+                <p class="text-gray-400 text-sm md:text-base">Marketing Director at XYZ Corp</p>
+              </div>
+            </div>
+
+          </div>
+          <!-- Controls -->
+          <div class="flex justify-center items-center gap-6 md:gap-10 mt-8 md:mt-12 pl-4 md:pl-5 pb-6 md:pb-10">
+            <img src="./Arrow 3 (1).png" class="cursor-pointer w-6 md:w-auto h-auto" alt="Arrow Left">
+
+            <!-- Stars -->
+            <div class="flex gap-1 md:gap-2 text-base md:text-xl">
+              <span class="text-primary">★</span>
+              <span class="text-white">★</span>
+              <span class="text-white">★</span>
+              <span class="text-white">★</span>
+              <span class="text-white">★</span>
+            </div>
+            <img src="./Arrow 3.png" class="w-4 md:w-5 cursor-pointer h-auto" alt="Arrow Right">
+          </div>
+      </section>
+
+      <section>
+        <div
+          class="py-10 md:py-20 flex flex-col md:flex-row items-start md:items-center p-4 md:p-5 gap-4 md:gap-8 px-4">
+          <h2 class="inline-block bg-primary p-2 rounded text-2xl md:text-3xl lg:text-4xl font-bold">Contact us</h2>
+          <p class="text-sm md:text-base lg:text-lg">Connect with Us: Let's Discuss Your <br class="hidden md:block">
+            Digital Marketing Needs</p>
+        </div>
+      </section>
+
+      <section>
+        <div
+          class=" section-wrapper bg-card-hover rounded-[20px] md:rounded-[40px] overflow-hidden pb-10 md:pb-20 flex flex-col lg:flex-row relative mx-8 md:mx-5">
+          <!-- Form Wrapper -->
+          <div class="form-wrapper px-4 md:px-8 lg:px-24 pt-8 md:pt-16 w-full lg:w-1/2 lg:max-w-[553px]">
+
+            <!-- Form Ratio Buttons -->
+            <div class="flex gap-4 md:gap-6 mb-6 md:mb-10">
+              <label class="flex items-center gap-2 md:gap-3 cursor-pointer text-sm md:text-base">
+                <span class="w-4 h-4 md:w-4.5 md:h-4.5 border-2 border-text-color rounded-full inline-block"></span>
+                Say Hi
+              </label>
+
+              <label class="flex items-center gap-2 md:gap-3 cursor-pointer text-sm md:text-base">
+                <span class="w-4 h-4 md:w-4.5 md:h-4.5 border-2 border-text-color rounded-full inline-block"></span>
+                Get a Quote
+              </label>
+            </div>
+
+            <!-- Form -->
+            <div>
+              <form class="flex flex-col gap-4 md:gap-6 w-full">
+                <label class="text-xs md:text-sm">Name</label>
+                <input type="text" placeholder="Name"
+                  class="w-full p-2 md:p-3 border-[1.6px] border-secondary-color rounded-md text-sm focus:bg-primary transition" />
+
+                <label class="text-xs md:text-sm">Email</label>
+                <input type="email" placeholder="Email"
+                  class="w-full p-2 md:p-3 border-[1.6px] border-secondary-color rounded-md text-sm focus:bg-primary transition" />
+
+                <label class="text-xs md:text-sm">Message</label>
+                <textarea placeholder="Message"
+                  class="w-full p-2 md:p-3 border-[1.6px] border-secondary-color rounded-md text-sm focus:bg-primary transition min-h-[100px] md:min-h-[120px]"></textarea>
+
+                <button type="submit"
+                  class="mt-4 md:mt-7 w-full bg-secondary text-background py-2 md:py-3 rounded-md hover:bg-primary hover:text-secondary transition text-sm md:text-base">
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Form Image -->
+          <div class="hidden md:block w-full lg:w-1/2 relative;">
+            <img src="./star (1).png" alt="star (1).png"
+              class="ml-[602px]" />
+          </div>
+      </section>
+       <!-- Footer -->
+      <footer class="p-5 mx-auto mt-10 md:mt-[100px] mb-5 px-4 md:px-0">
+        <div class="bg-secondary mt-12 p-5">
+          
+          <div
+            class=" flex flex-col gap-[10px] md:flex-row md:justify-between md:items-center md:gap-10 mb-6 md:mb-8 mt-10">
+            <!-- Footer Left with Logo -->
+            <div class="footer-left w-full md:w-auto">
+              <div class="footer-logo text-center mb-5 md:text-left md:mb-0 md:mr-5">
+                <img src="./footer.png" alt="footer.png" class="w-auto h-auto max-w-full md:max-w-none">
+              </div>
+            </div>
+
+            <!-- Footer Links -->
+            <div class=" flex flex-col gap-[25px] md:flex-row md:gap-6 md:items-center w-full md:w-auto">
+              <a href="#" class="text-background md:text-base hover:underline transition">Services</a>
+              <a href="#" class="text-background md:text-base hover:underline transition">Use Cases</a>
+              <a href="#" class="text-background md:text-base hover:underline transition">Pricing</a>
+              <a href="#" class="text-background md:text-base hover:underline transition">Blog</a>
+              <a href="#" class="text-background md:text-base hover:underline transition">About us</a>
+            </div>
+
+            <!-- Social Icons -->
+            <div class= "w-full md:w-auto flex justify-center md:justify-start">
+              <a href="#" class=" flex gap-2 md:gap-3">
+                <img src="./Social icon.png" alt="Social icon"
+                  class="w-6 h-6 md:w-8 md:h-8 hover:opacity-80 transition">
+                <img src="./Social icon 2.png" alt="Social icon 2"
+                  class="w-6 h-6 md:w-8 md:h-8 hover:opacity-80 transition">
+                <img src="./Social icon (3).png" alt="Social icon 3"
+                  class="w-6 h-6 md:w-8 md:h-8 hover:opacity-80 transition">
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Tag -->
+          <span
+            class=" inline-block bg-[#B9FF66] text-background px-2.5 py-1 rounded-md font-bold text-sm md:text-base mb-4 md:mb-4 mt-6 md:mt-0">Contact
+            us:</span>
+
+          <!-- Info Section -->
+          <div
+            class="info flex flex-col gap-[15px] md:flex-row md:gap-6 md:items-start md:justify-between mt-4 md:mt-6">
+            <!-- Contact Information -->
+            <div
+              class="flex flex-col gap-4 md:gap-5 text-background md:text-base md:text-lg md:pr-[30%] md:pt-2.5 w-full md:w-auto">
+              <p>Email: info@positivus.com</p>
+              <p>Phone: 555-567-8901</p>
+              <p>
+                Address: 1234 Main St<br>
+                Moonstone City, Stardust State 12345
+              </p>
+            </div>
+
+            <!-- Horizontal Rule - Hidden on mobile, visible on desktop -->
+            <hr class="hidden md:block border-gray-300 w-px h-auto mx-4">
+
+            <!-- Footer Right with Subscribe Box -->
+            <div class="py-4 md:py-[58px] px-0 md:px-5 w-full md:w-auto">
+              <div class=" flex flex-col gap-[15px] md:flex-row md:gap-6 md:items-center">
+                <input type="email" placeholder="Email"
+                  class="w-full md:w-auto px-[18px] py-3.5 rounded-xl text-sm md:text-background focus:bg-[#B9FF66] focus:text-[#0D0D0D] focus:outline-none transition border border-gray-300">
+                <button
+                  class="btn btn-success bg-[#0D0D0D]  text-background px-5 py-2.5 rounded-md hover:bg-[#B9FF66] hover:text-[#0D0D0D] transition text-sm md:text-base w-full md:w-auto whitespace-nowrap">Subscribe
+                  to news</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer Bottom -->
+          <div
+            class="
+             flex flex-col md:flex-row justify-between items-center gap-4 mt-6 md:mt-8 pt-6 border-t border-gray-300 text-sm md:text-background">
+            <p class="text-center md:text-left">© 2023 Positivus. All Rights Reserved.</p>
+            <a href="#" class="underline hover:no-underline transition text-center md:text-right">Privacy Policy</a>
+          </div>
+        </div>
+      </footer>
+    
+  </main>
+  <!-- End of Page Wrapper Container -->
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
